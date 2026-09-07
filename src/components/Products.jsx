@@ -17,8 +17,8 @@ export default function Products({ products = [] }) {
               <h3>{product.name}</h3>
               <p className="product-description">{product.description}</p>
               <div className="product-actions">
-                <a href="/contact" className="btn-secondary">Enquire Now</a>
-                <a href="/contact" className="btn-primary">Order Now</a>
+                <a href="/contact" className="btn-secondary">Enquire</a>
+                <a href="/contact" className="btn-primary">Order now</a>
               </div>
             </div>
           </div>

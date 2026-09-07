@@ -3,6 +3,7 @@ import Products from '../components/Products'
 import Contact from '../components/Contact'
 import About from '../components/About'
 import Footer from '../components/Footer'
+import Gallery from '../components/Gallery'
 import '../styles/Header.css'
 
 const products = [
@@ -35,18 +36,20 @@ const products = [
 export default function HomePage() {
   return (
     <div className="app">
-      <div style={{ paddingTop: '70px' }}>
+      <div>
         <Hero />
         <section className="why-choose-us">
-          <h2>Why Choose Us</h2>
+          <p className="section-kicker">The Mlu promise</p>
+          <h2>Why choose us</h2>
           <div className="features">
-            <div>Quality Products</div>
-            <div>Reliable Service</div>
-            <div>Customer Focused</div>
+            <div><strong>Quality products</strong><span>Raised and supplied with care</span></div>
+            <div><strong>Reliable service</strong><span>Consistent local supply</span></div>
+            <div><strong>Customer focused</strong><span>Helpful support from enquiry to order</span></div>
           </div>
         </section>
 
         <Products products={products} />
+        <Gallery />
         <About />
         <Contact />
         <Footer />

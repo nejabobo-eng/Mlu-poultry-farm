@@ -10,7 +10,7 @@ function App() {
   return (
     <Router>
       <Header />
-      <main style={{ paddingTop: '80px' }}>
+      <main>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/products" element={<ProductsPage />} />

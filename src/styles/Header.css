@@ -22,7 +22,12 @@
 .logo {
   cursor: pointer;
   transition: transform 0.3s ease;
+  display: flex;
+  align-items: center;
 }
+
+.header-nav a { padding: 8px 10px; border-radius: 8px; }
+.header-nav a:hover, .header-nav a:focus-visible { color: var(--accent); background: rgba(255,255,255,.06); }
 
 .site-logo {
   height: 48px;
@@ -88,8 +93,9 @@
 }
 
 @media (max-width: 768px) {
+  .header-container { padding: 10px 14px; }
   .header-nav {
-    gap: 10px;
+    gap: 2px;
   }
 
   .header-nav button {
@@ -98,6 +104,10 @@
   }
 
   .logo h2 {
-    font-size: 1.2rem;
+    display: none;
   }
+  .site-logo { height: 40px; margin-right: 4px; }
+  .header-nav a { padding: 7px 6px; font-size: .82rem; }
 }
+
+@media (max-width: 390px) { .header-nav a { font-size: .75rem; padding-inline: 4px; } }

@@ -26,6 +26,9 @@ body {
   overflow-x: hidden;
 }
 
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+main { padding-top: 80px; }
+
 html {
   scroll-behavior: smooth;
 }

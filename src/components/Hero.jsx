@@ -8,22 +8,27 @@ export default function Hero() {
   }
 
   return (
-    <section className="hero">
-      <div className="hero-overlay"></div>
-      <div className="hero-image" style={{ backgroundImage: "url('/images/hero/hero-broilers-01.png')" }}></div>
+    <section className="hero" aria-labelledby="hero-title">
+      <div className="hero-image" aria-hidden="true"></div>
+      <div className="hero-overlay" aria-hidden="true"></div>
 
-      <div className="hero-content">
-        <img src="/images/logo/mlu-poultry-farm-logo.png" alt="Mlu Poultry Farm" style={{ height: 80, marginBottom: 12 }} />
-        <h1>Mlu Poultry Farm</h1>
-        <h2>Quality Poultry Products You Can Trust</h2>
+      <div className="hero-inner">
+        <div className="hero-logo-panel">
+          <img className="hero-logo" src="/images/logo/mlu-poultry-farm-logo.png" alt="Mlu Poultry Farm (Pty) Ltd — Quality, Integrity, Growth" fetchPriority="high" />
+        </div>
 
-        <p className="hero-intro">
-          We are committed to supplying quality poultry products while maintaining high standards of care, hygiene, and customer service.
-        </p>
+        <div className="hero-content">
+          <p className="hero-eyebrow">Ndwedwe • KwaZulu-Natal</p>
+          <h1 id="hero-title">Quality poultry.<br />Grown with care.</h1>
 
-        <div className="hero-buttons">
-          <button className="btn-primary" onClick={scrollToProducts}>View Products</button>
-          <button className="btn-secondary" onClick={scrollToContact}>Contact Us</button>
+          <p className="hero-intro">
+            Reliable broilers, day-old chicks, fertile eggs and organic fertilizer for homes, farmers and local traders.
+          </p>
+
+          <div className="hero-buttons">
+            <button className="btn-primary" onClick={scrollToProducts}>Explore our products</button>
+            <button className="btn-secondary" onClick={scrollToContact}>Get in touch</button>
+          </div>
         </div>
       </div>
     </section>

@@ -60,12 +60,12 @@ export default function Contact() {
           <div className="contact-details">
             <div className="contact-item">
               <h4>Phone</h4>
-              <p>062 247 5462</p>
+              <p><a href="tel:+27622475462">062 247 5462</a></p>
             </div>
 
             <div className="contact-item">
               <h4>Email</h4>
-              <p>nejabobo@gmail.com</p>
+              <p><a href="mailto:nejabobo@gmail.com">nejabobo@gmail.com</a></p>
             </div>
           </div>
         </div>
