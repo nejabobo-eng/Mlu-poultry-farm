@@ -3,7 +3,6 @@ export default function Products({ products = [] }) {
     <section className="products">
       <div className="section-header">
         <h2>Our Products</h2>
-        <p>Clear farm prices. Enquire only when the price works for you.</p>
       </div>
 
       <div className="product-grid">
