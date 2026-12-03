@@ -5,6 +5,13 @@ export default function Products({ products = [] }) {
         <h2>Our Products</h2>
       </div>
 
+      <div className="section-header">
+        <h3>Our Pig Breeds and Genetics</h3>
+        <p>At Mlu Poultry Farm, we use Landrace and Camborough (PIC) genetics in our piggery.</p>
+        <p><strong>Camborough (PIC)</strong> – A commercial hybrid maternal pig line developed for high fertility, large litters, rapid growth and efficient feed conversion in its offspring.</p>
+        <p><strong>Landrace</strong> – A recognised pig breed characterised by its long body, drooping ears, excellent mothering ability and high reproductive performance.</p>
+      </div>
+
       <div className="product-grid">
         {products.map((product) => (
           <div key={product.id} className="product-card">
